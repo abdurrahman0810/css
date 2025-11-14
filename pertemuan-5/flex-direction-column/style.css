@@ -1,0 +1,16 @@
+.container{
+    background-color:yellowgreen ;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    
+}
+.berok{
+    background-color: gainsboro;
+}
+.koman{
+    background-color: green;
+}

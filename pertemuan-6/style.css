@@ -1,0 +1,45 @@
+p {
+  text-align: right;
+}
+.teks-arab {
+  direction: rtl;
+  text-align: center;
+}
+
+.text-dec{
+
+    /* text-decoration: line-through solid black; */
+    /* text-decoration: underline dashed green; */
+    /* text-decoration: overline wavy red; */
+    /* text-decoration: none; */
+
+     /* gunanya mengatur teks besar atau kecilnya huruf */
+    text-transform: uppercase;
+    text-transform: lowercase;
+
+}
+.text-space{
+/* spasi di awal paragraf */
+    text-indent: 70px;
+/* mengatur spasi / jarak antar huruf */
+    letter-spacing: 4px;
+/* mengatur jarak antar baris */
+    line-height: 50px;
+/* mengatur jarak setiap kata */
+    word-spacing: 20px;
+
+    white-space: break-spaces;
+
+   
+
+}
+.text-overflow{
+    /* background-color: goldenrod;  */
+    width: 320px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    text-shadow: 4px 4px  8px rgb(rgba(255, 0, 0, 0.648), green, blue);
+}
+

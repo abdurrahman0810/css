@@ -1,0 +1,36 @@
+.line button{
+    /* width: 60px; */
+    /* height: 30px; */
+   
+    /* border-style: double; */
+   /* border: none; */
+
+  
+   border-style: dotted;
+}
+
+.line h1 {
+    /* border:  so10px 0px 2px 0px ; */
+    border-width: 2px;
+    
+}
+.rounded button {
+    border-radius: 0 12px;
+    padding: 90px 50px;
+    background-color: gold;
+    border: 0px solid    red; 
+    border-right: 2px solid hotpink;
+    color: yellow;
+    
+
+}
+
+.box-one{
+    width: 300px;
+    padding: 20px;
+        
+    border: 100px solid transparent;
+    border-image: url(aquakan\ berangkat\ 🗿.jpg);
+    border-image-slice: 20;
+    border-image-repeat: round;
+}

@@ -1,0 +1,34 @@
+.container {
+  background-color: blue;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.container2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container3 {
+  display: flex;
+  flex-direction:column;
+  align-items: center;
+  background-color: aquamarine;
+}
+.kolom1 {
+  background-color: red;
+}
+
+.kolom2 {
+  background-color: purple;
+}
+/** browser dengan lebar 391 maka akan menerapkan style ini*/
+@media (min-width: 391px) {
+  .container3 {
+    background-color: tomato;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

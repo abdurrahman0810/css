@@ -1,0 +1,44 @@
+.janok {
+  background-color: #d9d9d9;
+  height: 60px;
+  margin-left: 15px;
+  margin-right: 10px;
+}
+.jamal {
+  background-color: #9f9f9f;
+  width: 10000px;
+  height: 40px;
+  margin-right: 45px;
+  margin-top: 1px;
+}
+.saman {
+  background-color: #ebeaea;
+  width: 600px;
+  height: 60px;
+  padding-top: 80px;
+  padding-right: 80px;
+  padding-left: 600px;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: row;
+}
+.samon {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  height: 6px;
+  padding-top: 30px;
+  padding-right: 1px;
+  padding-left: 6px;
+  width: 10px;
+  margin-left: 20px;
+  margin-bottom: 30 px;
+  margin-right: 20px;
+}
+
+.saman {
+  background-color: #ebeaea;
+  display: flex;
+  flex-direction: row;
+  color: green;
+}

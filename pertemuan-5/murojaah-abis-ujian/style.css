@@ -1,0 +1,26 @@
+.parent {
+  background-color: green;
+  color: red;
+
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  margin:0 5%;
+}
+
+.kolom-1 {
+  background-color: blue;
+  order: 4;
+}
+
+.kolom-2 {
+  background-color: red;
+}
+.tombol {
+    color: white;
+    background-color: rgba(215, 96, 199, 1);
+    padding: 10px 20px;
+    margin: 5px;
+}
+

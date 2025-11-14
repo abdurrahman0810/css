@@ -1,0 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.body {
+  height: 300vh;
+}
+
+.sd-kiri {
+  position: relative;
+  width: 150px;
+  height: 1200px;
+  background-color: gray;
+  margin-top: 100px;
+}
+.header {
+  text-align: center;
+  background-color: green;
+  width: 1500px;
+  height: 50px;
+  position: fixed;
+  top: 0;
+}
+.st-element {
+  /* width: 1420px; */
+  height: 30px;
+  position: sticky;
+  background-color: yellow;
+  font-weight: 100;
+  top: 70px;
+  margin: 70px;
+  margin-left: 100px;
+  z-index: -1;
+}
+
+.text {
+    background: #6e3a12;
+    background: linear-gradient(90deg, rgba(110, 58, 18, 0) 0%, rgba(87, 199, 133, 1) 51%, rgba(237, 221, 83, 1) 100%);
+    width: 200px;
+    height: 200px;
+    margin-left: 200px;
+    font-weight:400;
+
+}
+.btn{
+    margin-left: 200px;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: -1;
+}
+
+.ktn-utama{
+    width: 1300px;
+    height: 100px;
+    margin-left: 200px;
+    background-color: hotpink;
+    /* margin-top: 100px; */
+    margin-bottom: 100px;
+    position: relative;
+    top: 0;
+    left: 0 ;
+}
+
+

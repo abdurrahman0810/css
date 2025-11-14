@@ -1,0 +1,50 @@
+.container {
+  /* background-color: red; */
+  height: 100vh;
+  margin-right: 5%;
+  margin-left: 5%;
+  padding-bottom: 40px;
+}
+
+.wrap-img {
+  width: 500px;
+}
+
+.saman {
+  background-color: rgba(215, 96, 199, 1);
+  border-radius: 30px;
+  display: flex;
+  width: 50px;
+}
+
+.wrap-img img {
+  width: 100%;
+}
+
+@media (min-width: 391px) {
+  .container {
+    /* background-color: darkslateblue; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* .borax {
+  background-color: red;
+  } */
+/* .kontainer {
+    background-color: gold;
+    } */
+
+.bontainer {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.box1 {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}

@@ -1,0 +1,38 @@
+.container1{
+    flex-direction: row;
+    display: table-column;
+    background-color: green;
+
+    margin-right: 5%;
+    margin-left: 5%;
+    justify-content:space-between;
+    
+    align-items: center;
+}
+
+.container2{
+   
+    display: flex;
+    margin-right: 5%;
+    margin-left: 5%;
+    justify-content:space-between; 
+    flex-direction: row;
+}
+
+.boxy {
+    background-color: blanchedalmond;
+}
+
+.sapi{
+    background-color: fuchsia
+}
+
+.sami{
+    justify-content:space-between ;
+    flex-direction: row;
+    align-items: center;
+    display: flex;
+    background-color: green;
+}
+
+

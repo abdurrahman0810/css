@@ -1,0 +1,45 @@
+* {
+  margin: 20px;
+  padding: 0;
+}
+
+.solid {
+  /* background-color: red; */
+  border: 3px solid black;
+}
+.two {
+  border: 3px solid blue;
+  border-radius: 20px;
+}
+.tree {
+  border: 3px dashed red;
+}
+.four {
+  border: 3px dotted purple;
+}
+.five {
+  border: 3px double green;
+}
+.six {
+  border: 3px groove #34034a;
+}
+.seven h3 {
+  border: 20px inset #882800;
+}
+.eight {
+  border: 3px outset #1d9adc;
+}
+.nine {
+  border: 3px ridge red;
+}
+.ten {
+  border-bottom: 5px solid green;
+  border-left: 5px solid yellow;
+  border-top: 5px solid red;
+  border-right: 5px solid blue;
+}
+.last h3{
+    border-width: 5px;
+    border-style: solid;
+    border-image: linear-gradient(to left, red, blue) 1;
+}
