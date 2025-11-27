@@ -1,0 +1,16 @@
+.box-one{
+    width: 200px;
+    background-color: red;
+
+}
+.box-two{
+
+}
+.container{
+    display: flex;
+    width: 600px;
+ background-color: aquamarine;
+}
+img{
+    width: 100%;
+}
