@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+     font-family: "Inter", sans-serif;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #7784A3;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    /* width: 00px; */
+    /* height: 00px; */
+}
+nav .beda{
+    /* margin-left: 30px; */
+    margin-right: 200px;
+    color: #FF9C01;
+}
+.wrap-img-pp img{
+    width: 200%;
+
+}
+.wrap-img-pp{
+    margin: 20px 160px;
+}
+.text {
+    text-align: center;
+}
+.btn-tn button{
+   text-align: center;
+   /* margin-bottom: 30px;  */
+}
