@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Lato;
+}
+body {
+     background-color: rgba(5, 242, 242, 1);
+     background-color: rgba(166, 20, 115, 1);
+  /* background-color: red; */
+  /* background: #A61473;
+background: linear-gradient(90deg, rgba(166, 20, 115, 0) 0%, rgba(5, 242, 242, 1) 100%); */
+}
+#Container-one {
+  float: inline-start;
+}
+.biz {
+  padding-top: 10rem;
+  padding-left: 9.9rem;
+}
+.img-shoes {
+  /* background-color: red; */
+}
+.img-shoes img {
+  /* margin-left: 20rem; */
+  width: 5%;
+  margin-right: 100vh;
+  float: left;
+}
+.teks {
+  clear: left;
+}
+
+.teks p {
+  color: #ffffff;
+  font-weight: 400;
+  margin-top: 2rem;
+  /* float: left; */
+  /* clear: right; */
+}
+.teks h1 {
+  /* float: left; */
+  color: #ffffff;
+  font-size: 5rem;
+}
+.btn-shop p {
+  font-weight: 500;
+
+  color: rgba(166, 20, 115, 1);
+}
+.btn-shop {
+    margin-top: 2vh;
+  padding: 2vh 2vw;
+  border-radius: 10px;
+  border: 0.01px solid white;
+}
+.bizz {
+}
+.biz-two {
+  clear: left;
+}
+.teks-two h1 {
+  float: left;
+  color: #ffffff;
+}
+.kotak-one p{
+    margin-top: 2.7vh;
+}
+.kotak-one {
+  margin-left: 30px;
+  float: left;
+  width: 30vh;
+  height: 30.9vh; /* From https://css.glass */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 1);
+}
