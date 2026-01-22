@@ -1,0 +1,63 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.card {
+  width: 300px;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabs-container {
+  background-color: #007bff;
+
+  overflow-x: auto;
+  white-space: nowrap;
+
+  padding-bottom: 5px;
+}
+
+.tab-link {
+  display: inline-block;
+  color: white;
+  padding: 15px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-right: 1px solid rgba(255, 255, 255, 0.5); /* Garis pemisah */
+}
+
+.tab-link:last-child {
+  border-right: none;
+  height: 10px;
+}
+
+/* .tabs-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.tabs-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+.tabs-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+} */
+
+.content {
+  overflow-y: scroll;
+  background-color: #ffe4c4;
+  padding: 20px;
+  color: #333;
+  height: 20em;
+  /* line-height: 1.5; */
+}
