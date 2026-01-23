@@ -19,10 +19,8 @@ body {
 
 .tabs-container {
   background-color: #007bff;
-
   overflow-x: auto;
   white-space: nowrap;
-
   padding-bottom: 5px;
 }
 
@@ -39,19 +37,6 @@ body {
   border-right: none;
   height: 10px;
 }
-
-/* .tabs-container::-webkit-scrollbar-track {
-  background: #f1f1f1;
-}
-
-.tabs-container::-webkit-scrollbar-thumb {
-  background: #888;
-  border-radius: 5px;
-}
-
-.tabs-container::-webkit-scrollbar-thumb:hover {
-  background: #555;
-} */
 
 .content {
   overflow-y: scroll;
