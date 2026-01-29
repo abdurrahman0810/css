@@ -1,0 +1,80 @@
+.set {
+  list-style-type: none;
+}
+.tes {
+  list-style-type: upper-roman;
+}
+.container {
+  width: 10rem;
+  gap: 20px;
+  background-color: red;
+  /* background-color: azure; */
+  display: flex;
+  flex-direction: column;
+  /* flex-direction: row; */
+  /* list-style-type: none; */
+  /* background-color: blue; */
+}
+.container li {
+  /* display: flex;
+    list-style-type: lower-roman; */
+}
+h5 {
+  background-color: blue;
+  color: white;
+}
+a {
+  text-decoration: none;
+  background-color: blue;
+  /* background-color: blue; */
+  list-style-type: none;
+  transition: color 0.1s;
+  /* padding: 30px 50px; */
+}
+.active {
+  color: blue;
+  background-color: beige;
+}
+a:hover {
+  /* width: auto; */
+  color: white;
+  background-color: blue;
+  text-decoration: underline;
+}
+
+.container-two {
+  /* padding: 10px 70px; */
+  background-color: blue;
+  /* display: flex;
+  flex-direction: row; */
+  gap: 20px;
+}
+.c {
+  display: flex;
+  gap: 30px;
+  flex-direction: row;
+  /* color: white; */
+}
+p {
+  transition: color cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+p:hover {
+  color: white;
+}
+.container-tree li {
+  background-color: green;
+  list-style-position: outside;
+}
+.container-four li {
+  list-style-position: inside;
+  background-color: green;
+}
+.last ul li {
+  list-style-image: url(https://assets.ubuntu.com/v1/dbf71c80-favicon.ico?);
+}
+.short-hand li {
+  background-color:bisque ;
+  list-style: inside
+   url(https://assets.ubuntu.com/v1/dbf71c80-favicon.ico?);
+  /* background-color: bisque; */
+}

@@ -1,6 +1,6 @@
 * {
   box-sizing: border-box;
-  font-family: sans-serif;
+  font-family: cursive;
 }
 
 body {
@@ -14,7 +14,7 @@ body {
 .card {
   width: 300px;
   background-color: white;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); */
 }
 
 .tabs-container {
@@ -30,7 +30,7 @@ body {
   padding: 15px 20px;
   text-decoration: none;
   font-weight: bold;
-  border-right: 1px solid rgba(255, 255, 255, 0.5); /* Garis pemisah */
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
 }
 
 .tab-link:last-child {
